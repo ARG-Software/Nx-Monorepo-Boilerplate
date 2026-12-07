@@ -1,4 +1,4 @@
-FROM docker.io/node:26.13.1-alpine
+FROM docker.io/node:26.14.0-alpine
 
 ENV NODE_ENV=production
 ENV NEXT_TELEMETRY_DISABLED=1
